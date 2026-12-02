@@ -17,7 +17,7 @@ Agradecimento especial aos professores Pedro Olmo e Clodoveu Augusto pelo o trab
 ## Como Compilar
 
 1. Tenha o **MinGW32** e a biblioteca **Allegro 5** configurados na sua máquina.
-2. Confira se o `Makefile` está na mesma pasta do código-fonte e que a versão do **MinGW32** e do **Allegro** e o mesmo de sua máquina .
+2. Confira se o `Makefile` está na mesma pasta do código-fonte e que a versão do **MinGW32** e do **Allegro** seja a mesma sua máquina.
 3. Abra o terminal no diretório do projeto e execute:
 
 ```bash
