@@ -227,8 +227,8 @@ void drawOxigenio(Sub sub){
  * @brief Inicializa posicao, velocidade, direcoes, oxigenio e cor.
  * @param sub Ponteiro para o submarino a ser inicializado.
  *
- * O submarino comeca no limite da faixa superior, com velocidade
- * SUB_VEL_ABOVE, sem movimento e com o reservatorio cheio.
+ * O submarino comeca no limite da faixa superior
+ * 
  */
 void initSub(Sub *sub) {
 	sub->x = 0;
