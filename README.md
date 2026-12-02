@@ -1,7 +1,7 @@
 # Seaquest em C (Allegro 5)
 
 Jogo arcade 2D desenvolvido em **C puro** com a biblioteca gráfica **Allegro 5**, inspirado no clássico **Seaquest**
-(Atari 2600, 1983). O projeto foi criado como trabalho prático da disciplina de **Programação e Desenvolvimento de Software I (PDS-1)** na **UFMG**. Todo o **código** esta comentando no arquivo `seaquest_v0.c`.
+(Atari 2600, 1983). O projeto foi criado como trabalho prático da disciplina de **Programação e Desenvolvimento de Software I (PDS-1)** na **UFMG**. Todo o **código** esta comentado no arquivo `seaquest_v0.c`.
 Agradecimento especial aos professores Pedro Olmo e Clodoveu Augusto pelo o trabalho.
 
 ---
