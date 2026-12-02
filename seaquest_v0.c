@@ -1,8 +1,8 @@
 /**
  * @file Trabalho seaquest_v0_documentado.c
- * @brief Trabalho de PDS1 materia da UFMG com inspiracao no jogo SeaQuest 1983 do atari
+ * @brief Trabalho de PDS1 UFMG com inspiracao no jogo SeaQuest 1983 do atari
  * 
- * Objetivo e simples coletar as bolinhas verdes e trazer para superficie sem quer o misseis
+ * Objetivo e simples coletar as bolinhas verdes e trazer para superficie sem que o misseis
  * vermelhos atinjam seu sumbmarino e que nao fique sem oxigenio
  * 
  * 
