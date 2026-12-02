@@ -176,7 +176,7 @@ void drawScenario(Sub sub, int time) {
  * @note claro se fosse um jogo comercial seria tratado com mais carinho essa escolha de deisgn
  * @note a centralizacao foi pensando em centralizar a tela/2 - quantos caracteres existem *tamanho medio da letra (um chute)
  */
-void drawTempo(int time){
+void drawTempo(int time, int cima){
 	time = time/100;
 	char texto_tempo[15];
 	if(time <60){
@@ -206,8 +206,12 @@ void drawTempo(int time){
 			}
 		}	
 			}
-	
-   	al_draw_text(size_32, al_map_rgb(0,200,0), SCREEN_W/2 -strlen(texto_tempo)*12 , 10, 0, texto_tempo);
+	if(cima==1){
+		al_draw_text(size_32, al_map_rgb(0,200,0), SCREEN_W/2 , 10, ALLEGRO_ALIGN_CENTER, texto_tempo);
+	}else{
+		al_draw_text(size_32, al_map_rgb(0,200,0), SCREEN_W/2 , SCREEN_H/2-50, ALLEGRO_ALIGN_CENTER, texto_tempo);
+	}
+   	
 
 
 
@@ -868,7 +872,8 @@ int main(int argc, char **argv){
 			//3000/100= 30s
 		
 			time++;
-			drawTempo(time);
+			int aux_tempo =1;
+			drawTempo(time,aux_tempo);
 			drawCapacidadeArmazenamentoPessoas(scoreAux);
 			
 			//if(time%100==0){
@@ -989,9 +994,10 @@ int main(int argc, char **argv){
 		sprintf(texto_HighScore, "HighScore: %d",record);
 		sprintf(my_text, "Score: %d", SCORE);
 	}
-	
-	al_draw_text(size_32, al_map_rgb(200, 0, 30), SCREEN_W/3, SCREEN_H/2, 0, my_text);
-	al_draw_text(size_32,al_map_rgb(119, 0, 237),SCREEN_W/3, SCREEN_H/2+50,0,texto_HighScore);
+	int cima = 0;
+	drawTempo(time,cima);
+	al_draw_text(size_32, al_map_rgb(200, 0, 30), SCREEN_W/2, SCREEN_H/2, ALLEGRO_ALIGN_CENTER, my_text);
+	al_draw_text(size_32,al_map_rgb(119, 0, 237),SCREEN_W/2, SCREEN_H/2+50,ALLEGRO_ALIGN_CENTER,texto_HighScore);
 	
 
 
