@@ -33,7 +33,7 @@
  * As coordenadas (x, y) correspondem ao canto superior esquerdo do
  * submarino. dir_x e dir_y representam a direcao solicitada pelo teclado
  * (-1, 0 ou 1, normalmente). A velocidade e medida em pixels por quadro.
- * O campo oxygen e inicializado, mas ainda nao e atualizado no jogo.
+ * O campo oxygen
  * submarino possui nitro presionando a tecla LSHIFT e C que recupera a barra de oxigenio a custo de 3 pontos
  * 
  */
